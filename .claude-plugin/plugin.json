@@ -1,0 +1,26 @@
+{
+  "name": "klaviyo-skills",
+  "displayName": "Klaviyo Skills – Automations.app",
+  "version": "1.0.0",
+  "description": "12 Klaviyo skills for ecommerce flows, audiences, consent, email and SMS, signup forms, campaign testing, reporting, deliverability, and read-only API planning.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Klaviyo",
+    "email marketing",
+    "SMS marketing",
+    "Shopify",
+    "ecommerce",
+    "customer segmentation",
+    "Klaviyo flows",
+    "A/B testing",
+    "deliverability",
+    "Klaviyo API"
+  ]
+}

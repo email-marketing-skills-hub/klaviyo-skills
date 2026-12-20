@@ -1,0 +1,14 @@
+{
+  "name": "automations-klaviyo-skills",
+  "description": "Klaviyo Skills – Automations.app",
+  "owner": {
+    "name": "Automations.app"
+  },
+  "plugins": [
+    {
+      "name": "klaviyo-skills",
+      "source": ".",
+      "description": "12 Klaviyo skills for ecommerce flows, audiences, consent, email and SMS, signup forms, campaign testing, reporting, deliverability, and read-only API planning."
+    }
+  ]
+}
